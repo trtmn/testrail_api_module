@@ -100,6 +100,8 @@ Tests live in `tests/` with one file per module. The authoritative reference is 
 
 ## Versioning
 
+**Version tags must only be created on the `main` branch.** Never tag a release from a feature or topic branch — the PyPI publish workflow triggers on version tags and publishing from a non-main branch is not permitted. Verify you are on `main` before bumping or tagging a version.
+
 Use `uv version` for all version operations:
 
 ```bash
