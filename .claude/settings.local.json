@@ -4,8 +4,12 @@
       "Bash(ls:*)",
       "Bash(grep:*)",
       "Bash(python3:*)",
-      "Bash(uv pip install:*)",
-      "Bash(uvx --with pyyaml python:*)"
+      "Bash(python:*)",
+      "WebFetch(domain:thedwelling.church)",
+      "Bash(git:*)",
+      "Bash(uv:*)",
+      "Bash(uvx:*)",
+      "Bash(gh:*)"
     ]
   }
 }
